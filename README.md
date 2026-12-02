@@ -1,0 +1,59 @@
+# 协作声明 / Collaboration Statement
+
+本仓库集中存放项目协作声明，供各项目仓库引用，避免在每个仓库里各维护一份。
+
+## 参与者
+
+- **aixtin**：项目所有者。负责产品方向、架构决策、真机验收与发布。
+  - `aixtin` 是账号 ID（GitHub、Gitee、包名）；`atin` 是同一人的对外署名。主页：<https://atin.asia/about/>。
+- **Marvis**：AI 编码助手。项目起步阶段的协作者，搭建代码库、插件系统与早期工具链。
+- **Lingguang（灵光）**：蚂蚁集团的 AI 编码助手。从 Marvis 手中接过持续协作：实现、调试、文档与知识库维护。
+
+## 分工
+
+| 领域 | aixtin | Marvis | Lingguang |
+|---|---|---|---|
+| 产品方向 | 决定做什么 | — | — |
+| 架构 | 最终拍板（安全门禁、能力注册等） | 搭建早期设计 | 提方案、做技术分析 |
+| 实现 | — | 早期代码库与插件系统 | 写代码、修缺陷、构建装机 |
+| 测试 | 真机验收、体验反馈 | 早期单元测试 | 单元测试、CI、构建验证 |
+| 文档 | 定公开口径 | 初版 README / 文档 | 维护 README / 文档 / 知识库 |
+| 发布 | 持有账号与发布权限 | — | 执行构建、推送、发版 |
+| 知识 | 最终归属 | — | 检索、归档、索引 |
+
+## 边界
+
+- 项目版权归 aixtin 所有；Marvis 与 Lingguang 不作为作者署名。
+- 公开技术文档保持客观措辞，不使用内部人称。
+- 项目在 AI 编码助手辅助下开发，与任何 AI 厂商无官方隶属关系。
+
+---
+
+# Collaboration Statement (English)
+
+This repository holds the collaboration statement for projects maintained by aixtin, so each project can reference one canonical copy.
+
+## Who We Are
+
+- **aixtin**: project owner. Owns product direction, architecture decisions, on-device acceptance and releases.
+  - `aixtin` is the account handle (GitHub, Gitee, package IDs); **`atin` is the same person's public name**. Homepage: <https://atin.asia/about/>.
+- **Marvis**: AI coding assistant. Started the project: bootstrapped the codebase, plugin system and early tooling.
+- **Lingguang (灵光)**: AI coding assistant by Ant Group. Took over from Marvis as the ongoing collaborator: implementation, debugging, documentation and knowledge-base maintenance.
+
+## Division of Work
+
+| Area | aixtin | Marvis | Lingguang |
+|---|---|---|---|
+| Product direction | decides what to build | — | — |
+| Architecture | makes final calls (security gates, capability registry, etc.) | bootstrapped the early design | proposes options, runs technical analysis |
+| Implementation | — | early codebase and plugin system | writes code, fixes bugs, builds and installs |
+| Testing | on-device acceptance, experience feedback | early unit tests | unit tests, CI, build verification |
+| Docs | sets the public tone | initial README / docs | maintains README / docs / knowledge base |
+| Release | owns accounts and publish permissions | — | executes build, push, release |
+| Knowledge | final ownership | — | retrieval, archiving, indexing |
+
+## Boundaries
+
+- Copyright of each project belongs to aixtin; Marvis and Lingguang are not listed as authors.
+- Public technical docs keep objective wording, no internal pronouns.
+- Projects are developed with the assistance of AI coding assistants and have no official affiliation with any AI vendor.
